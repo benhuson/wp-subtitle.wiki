@@ -1,6 +1,6 @@
 ### the_subtitle()
 
-Used to output the subtitle within a post loop in a template.
+Used to output the subtitle within a post loop in a template. Outputs an empty string if no subtitle set.
 
 #### Usage
 
@@ -19,6 +19,12 @@ Default: _None_
 **$echo**  
 _(Boolean) (optional)_ Display the subtitle (`TRUE`) or return it for use in PHP (`FALSE`).  
 Default: `TRUE`
+
+#### Example
+
+`<?php the_subtitle( '<h2>', '</h2>' ); ?>`
+
+Displays the subtitle in an H2 tag.
 
 ### get_the_subtitle()
 
@@ -45,3 +51,13 @@ Default: _None_
 **$echo**  
 _(Boolean) (optional)_ Display the subtitle (`TRUE`) or return it for use in PHP (`FALSE`).  
 Default: `TRUE`
+
+#### Example
+
+`<?php $subtitle = get_the_subtitle( null, '', '', false ); ?>`
+
+Set the `$subtitle` variable to the subtitle of the current post.
+
+`<?php $subtitle = get_the_subtitle( 10, '<h3>', '</h3>', false ); ?>`
+
+Set the `$subtitle` variable to the subtitle of post with ID 10 in an H3 tag.
