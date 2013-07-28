@@ -1,1 +1,10 @@
-Coming Soon
+### Filters
+
+**wps_meta_box_title**  
+Change the title of the Subtitle meta box when editing a post.
+
+**wps_subtitle**  
+Filter the post subtitle.
+
+**wps_subtitle_field_description**  
+Add descriptive text below the subtitle field when editing a post.
