@@ -56,8 +56,8 @@ Default: `TRUE`
 
 `<?php $subtitle = get_the_subtitle( null, '', '', false ); ?>`
 
-Set the `$subtitle` variable to the subtitle of the current post.
+Set the $subtitle variable to the subtitle of the current post.
 
 `<?php $subtitle = get_the_subtitle( 10, '<h3>', '</h3>', false ); ?>`
 
-Set the `$subtitle` variable to the subtitle of post with ID 10 in an H3 tag.
+Set the $subtitle variable to the subtitle of post with ID 10 in an H3 tag.
