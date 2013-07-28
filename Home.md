@@ -4,4 +4,3 @@ For more information read the following documentation:
 
 * [Template Tags](https://github.com/benhuson/wp-subtitle/wiki/Template-Tags)
 * [Hooks & Filters](https://github.com/benhuson/wp-subtitle/wiki/Hooks-&-Filters)
-* [Examples](https://github.com/benhuson/wp-subtitle/wiki/Examples)
