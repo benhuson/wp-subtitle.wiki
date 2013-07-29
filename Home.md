@@ -8,5 +8,5 @@ For more information read the following documentation:
 For further help and usage examples please refer to the following:
 
 * [Add support for a custom post type](https://github.com/benhuson/wp-subtitle/wiki/Add-support-for-a-custom-post-type)
-* Change the title of the "Subtitle" meta box on the post edit screen _@todo_
-* Add a description below the subtitle field in the subtitle meta box _@todo_
+* _@todo_  Change the title of the "Subtitle" meta box on the post edit screen
+* _@todo_  Add a description below the subtitle field in the subtitle meta box
