@@ -9,4 +9,4 @@ For further help and usage examples please refer to the following:
 
 * [Add support for a custom post type](https://github.com/benhuson/wp-subtitle/wiki/Add-support-for-a-custom-post-type)
 * [Change the title of the "Subtitle" meta box on the post edit screen](https://github.com/benhuson/wp-subtitle/wiki/Change-the-title-of-the-subtitle-meta-box)
-* Add a description below the subtitle field in the subtitle meta box. _Coming soon..._
+* [Add a description below the subtitle field in the subtitle meta box](https://github.com/benhuson/wp-subtitle/wiki/Add-a-description-below-the-subtitle-field)
