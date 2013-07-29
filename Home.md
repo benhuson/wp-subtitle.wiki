@@ -4,3 +4,9 @@ For more information read the following documentation:
 
 * [Template Tags](https://github.com/benhuson/wp-subtitle/wiki/Template-Tags)
 * [Hooks & Filters](https://github.com/benhuson/wp-subtitle/wiki/Hooks-&-Filters)
+
+For further help and usage examples please refer to the following:
+
+* Add support for a custom post type.
+* Change the title of the "Subtitle" meta box on the post edit screen.
+* Add a description below the subtitle field in the subtitle meta box.
