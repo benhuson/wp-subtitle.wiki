@@ -35,3 +35,5 @@ If using WordPress 3.5+ and WP Subtitle 2.2+, then the subtitle field in the adm
 _Parameters:_
 * **$bool** _bool_ Use the meta box?
 * **$post** _string_ Post type.
+
+[View example](https://github.com/benhuson/wp-subtitle/wiki/Use-a-meta-box-for-editing-the-subtitle-rather-than-newer-admin-field-below-main-post-title)
