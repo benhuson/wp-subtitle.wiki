@@ -11,8 +11,7 @@ _(string)_ The title of the meta box.
 Default: "Subtitle"
 
 **$post_type**  
-_(string) (optional)_ Post type.  
-Default: The post type being filtered.
+_(string) (optional)_ The post type being filtered.
 
 #### Example
 
