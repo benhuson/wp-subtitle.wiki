@@ -21,17 +21,29 @@ _(string) (optional)_ The post type being filtered.
 
 Filter the post subtitle.
 
-_Parameters:_
-* **$subtitle** _string_ The subtitle.
-* **$post** _object_ Post object.
+#### Parameters
+
+**$subtitle**  
+_(string)_ The subtitle.  
+Default: The subtitle text.
+
+**$post**  
+_(object) (optional)_ The post object being filtered.
 
 ### wps_subtitle_field_description
 
 Add descriptive text below the subtitle field when editing a post.
 
-_Parameters:_
-* **$description** _string_ The description.
-* **$post** _object_ Post object.
+#### Parameters
+
+**$description**  
+_(string)_ The description.  
+Default: "".
+
+**$post**  
+_(object) (optional)_ The post object being filtered.
+
+#### Example
 
 [View example](https://github.com/benhuson/wp-subtitle/wiki/Add-a-description-below-the-subtitle-field)
 
@@ -39,8 +51,15 @@ _Parameters:_
 
 If using WordPress 3.5+ and WP Subtitle 2.2+, then the subtitle field in the admin is positioned below the main title field. If you would prefer to revert back to editing the subtitle field in a meta box you can use this filter to return false. This can be done for specific post types.
 
-_Parameters:_
-* **$bool** _bool_ Use the meta box?
-* **$post** _string_ Post type.
+#### Parameters
+
+**$use_meta_box**  
+_(boolean)_ Use the meta box?  
+Default: _false_
+
+**$post_type**  
+_(string) (optional)_ The post type being filtered.
+
+#### Example
 
 [View example](https://github.com/benhuson/wp-subtitle/wiki/Use-a-meta-box-for-editing-the-subtitle-rather-than-newer-admin-field-below-main-post-title)
