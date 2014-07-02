@@ -17,7 +17,7 @@ _(string) (optional)_ Text to place after the subtitle.
 Default: _None_
 
 **$echo**  
-_(Boolean) (optional)_ Display the subtitle (`TRUE`) or return it for use in PHP (`FALSE`).  
+_(boolean) (optional)_ Display the subtitle (`TRUE`) or return it for use in PHP (`FALSE`).  
 Default: `TRUE`
 
 #### Example
@@ -49,7 +49,7 @@ _(string) (optional)_ Text to place after the subtitle.
 Default: _None_
 
 **$echo**  
-_(Boolean) (optional)_ Display the subtitle (`TRUE`) or return it for use in PHP (`FALSE`).  
+_(boolean) (optional)_ Display the subtitle (`TRUE`) or return it for use in PHP (`FALSE`).  
 Default: `TRUE`
 
 #### Example
