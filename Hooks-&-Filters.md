@@ -63,3 +63,13 @@ _(string) (optional)_ The post type being filtered.
 #### Example
 
 [View example](https://github.com/benhuson/wp-subtitle/wiki/Use-a-meta-box-for-editing-the-subtitle-rather-than-newer-admin-field-below-main-post-title)
+
+### wps_subtitle_field_placeholder
+
+This allows you to add/change the placeholder text in the subtitle field.
+
+#### Parameters
+
+**$placeholder**  
+_(string)_ Placeholder text.
+Default: "Enter subtitle here"
