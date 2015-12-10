@@ -16,12 +16,6 @@ Add descriptive text below the subtitle field when editing a post.
 
 If using WordPress 3.5+ and WP Subtitle 2.2+, then the subtitle field in the admin is positioned below the main title field. If you would prefer to revert back to editing the subtitle field in a meta box you can use this filter to return false. This can be done for specific post types.
 
-### wps_subtitle_field_placeholder
+### [wps_subtitle_field_placeholder](https://github.com/benhuson/wp-subtitle/wiki/wps_subtitle_field_placeholder)
 
 This allows you to add/change the placeholder text in the subtitle field.
-
-#### Parameters
-
-**$placeholder**  
-_(string)_ Placeholder text.
-Default: "Enter subtitle here"
