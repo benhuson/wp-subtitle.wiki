@@ -1,4 +1,4 @@
-### the_subtitle()
+### [the_subtitle()](https://github.com/benhuson/wp-subtitle/wiki/the_subtitle)
 
 Used to output the subtitle within a post loop in a template. Outputs an empty string if no subtitle set.
 
