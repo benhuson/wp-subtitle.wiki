@@ -8,22 +8,9 @@ Change the title of the Subtitle meta box when editing a post.
 
 Filter the post subtitle.
 
-### wps_subtitle_field_description
+### [wps_subtitle_field_description](https://github.com/benhuson/wp-subtitle/wiki/wps_subtitle_field_description)
 
 Add descriptive text below the subtitle field when editing a post.
-
-#### Parameters
-
-**$description**  
-_(string)_ The description.  
-Default: "".
-
-**$post**  
-_(object) (optional)_ The post object being filtered.
-
-#### Example
-
-[View example](https://github.com/benhuson/wp-subtitle/wiki/Add-a-description-below-the-subtitle-field)
 
 ### wps_subtitle_use_meta_box
 
