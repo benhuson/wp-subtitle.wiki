@@ -14,4 +14,5 @@ For further help and usage examples please refer to the following:
 
 Compatibility and support for other plugins:
 
+* [WooCommerce](https://github.com/benhuson/wp-subtitle/wiki/WooCommerce-Plugin-Support)
 * [Yoast SEO](https://github.com/benhuson/wp-subtitle/wiki/Yoast-SEO-Plugin-Support)
