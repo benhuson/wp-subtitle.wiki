@@ -1,3 +1,4 @@
+The WP Subtitle API is implemented using action and filter hooks so you can build in support to your theme that will fail/hide gracefully if the plugin is not installed and active.
 
 The subtitle can be inserted into your theme template files (or plugin) using the following API:
 
