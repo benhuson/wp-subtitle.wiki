@@ -2,6 +2,7 @@ The WP Subtitle plugin allows your pages and posts to contain a subtitle. Also c
 
 For more information read the following documentation:
 
+* [API](https://github.com/benhuson/wp-subtitle/wiki/Template-API) - Use this instead of the old template tags
 * [Template Tags](https://github.com/benhuson/wp-subtitle/wiki/Template-Tags)
 * [Hooks & Filters](https://github.com/benhuson/wp-subtitle/wiki/Hooks-&-Filters)
 
